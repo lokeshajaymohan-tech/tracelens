@@ -221,4 +221,3 @@ A high score is a reason to read both files, not proof of copying.
 
 ---
 
-Based on TraceLens by Sai Charan Teja.
